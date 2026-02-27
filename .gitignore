@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
